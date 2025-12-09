@@ -1,0 +1,11 @@
+{
+    "name": "pd-audio-server",
+    "version": "1.0.0",
+    "description": "TCP Relay Server for Pure Data Audio Streaming",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "author": "",
+    "license": "ISC"
+}
